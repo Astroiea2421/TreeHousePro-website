@@ -1,0 +1,131 @@
+body { /*The defaults used throught the website*/
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /*Sets the font for the website*/
+    background-color: #181D27; /*Sets the backround page colour*/
+    color: #183120;/*Sets the default text colour*/
+    margin: 0px; /* Removes the browser's default page margin */
+    text-align:center;     /*Centres most text on the page*/
+    font-size: 17px;
+}
+
+#page_logo {   /*The logo atop each page*/
+    width: 670px; /*Sets the size of the image*/
+    background-color: #a9e2bf; 
+    border: 12px double #254D32; /*Creates a border around it*/
+    border-radius: 60px; /*Makes the border rounded*/
+    padding: 5px; /*Sets the space around the logo inside the border*/
+    margin: 15px; /*Sets the space around the border*/
+}
+
+h1 { /*Heading 1*/
+    font-size: 50px; /*Sets the size of the text*/
+    color:#D0DB97;
+}
+
+h2 { /*Heading 2*/
+    font-size: 30px;
+    color: #8cce96;
+    }
+
+h4 { /*Heading 4*/
+    color: #69B578;
+    font-size: 18px;
+}
+
+h5 {
+    color: #69B578;
+}
+
+p {
+    margin-left: 250px; /* Stops length on the right */
+    margin-right: 250px; /* Stops length on the left */
+    margin-inline: 50px;
+}
+
+div { /*Div makes gaps*/
+    padding: 1px;
+}
+   
+#container { /* coloured box */
+    width: 600px; /* width */
+    margin: 0 auto; /*Centres it*/
+    background-color: #d1e2a9;
+    line-height: 30px; /* Spaces between the lines*/
+    padding: 5px;
+    border-radius: 40px;
+    border: 5px solid #245824;
+}
+
+#designs { /*Border of treehouse designs*/
+    height: 500px;
+    border: 5px dashed #3A7D44;
+}
+
+#design_container { /* coloured box */
+    width: 400px; /* width */
+    margin: 0 auto; /*Centres it*/
+    background-color: #d1e2a9;
+    line-height: 30px; /* Spaces between the lines*/
+    padding: 5px;
+    padding-top: 20px;
+    border-radius: 40px;
+    border: 5px solid #245824;
+}
+
+footer {
+   background-color:#D0DB97;
+   color: #254D32;
+   padding-top: 30px;
+   padding-bottom: 30px;
+}
+
+li {
+    text-align: center;
+    width: fit-content;
+    margin: auto;
+    padding-left: 2px;
+}
+
+ol {
+    list-style-type: decimal;
+    margin: 0px 340px;
+    background-color: #d1e2a9;
+    line-height: 30px; /* Spaces between the lines*/
+    padding: 15px 50px;
+    border-radius: 40px;
+    border: 5px solid #245824;
+}
+
+ul {
+    list-style-type:"⸙  ";
+}
+
+nav { /*Sets Nav bar background colour*/
+	background-color: #3A7D44;
+}
+
+nav a {/*Creates the nav buttons*/
+	text-decoration: none; /* Removes the underline from  the link*/
+    background-color: #254D32;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:visited { /*Sets the colour of the text on the buttons*/
+	color: #daf0f7;
+}
+nav a:hover { /*Changes the bg colour of the buttons if you hover*/
+	background: #183120;
+}
+
+a:link, a:visited { /*Sets Default colour of links*/
+  color:#254D32;
+}
+
+a:hover, a:active { /*Sets Link colour if you hover*/
+  color:#69B578;
+}
+
+
+
